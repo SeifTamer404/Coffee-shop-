@@ -1,0 +1,217 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    margin: 0px 20px;
+
+    height: 100vh;
+    font-family: "Barlow", sans-serif;
+}
+nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin-bottom: 30px;
+}
+nav .logo {
+    display: flex;
+    align-items: center;
+    font-family: "Fraunces", serif;
+    color: rgb(40, 69, 61);
+}
+nav .logo h2 {
+    margin-left: 7px;
+}
+nav .menues ul li {
+    display: inline-block;
+    margin: 0px 6px;
+}
+nav .menues ul li a{
+    text-decoration: none;
+    color: rgb(166, 166, 166);
+    text-transform: uppercase;
+}
+nav .menues ul li a:hover{
+    color: #4e4d4d;
+}
+.about{
+    background-image: url(../images/about-us-hero-bg.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position:top;
+    width: 100%;
+    height: 400px;
+    color: #ededed;
+    border-radius: 15px;
+    margin-bottom: 120px;
+}
+.about .text {
+    width: 45%;
+    height: 75%;
+    padding: 40px 0px 40px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+}
+.about .text h2{
+    font-family: "Fraunces", serif;
+    font-size: 55px;
+    line-height: 38px;
+    width: 100%;
+}
+.about .text p {
+    font-size: 15px;
+    width: 80%;
+    font-weight: 100;
+    color: #e5e2e2;
+    line-height: 22px;
+}
+.commitment {
+    display: flex;
+    padding: 0px 50px;
+    justify-content: space-evenly;
+    align-self: center;
+    gap: 10%;
+}
+.commitment .img{
+    width: 40%;
+    height: 100%;
+    border-radius: 10px;
+}
+.commitment .text{
+    width: 40%;
+    /* height: 100%; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    gap: 20px;
+}
+.commitment .text h2 {
+    font-family: "Fraunces", serif;
+    color:#233e2f;
+    font-size: 40px;
+}
+.commitment .text p{
+    color: #272727;
+    line-height: 1.6;
+}
+.quality{
+    padding: 60px 60px;
+    margin-top: 230px;
+    margin-bottom: 200px;
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background: url(https://www.transparenttextures.com/patterns/asfalt-dark.png);
+    background-color: #2c2f36;
+    border-radius: 15px;
+    align-items: start;
+
+}
+.quality .text{
+    width: 50%;
+}
+.quality .text h2{
+    font-family: "Fraunces", serif;
+    padding-bottom: 20px;
+    font-size: 40px;
+    color: aliceblue;
+}
+.quality .text p{
+    color: rgb(195, 195, 195);
+    line-height: 1.6;
+    margin-bottom: 60px;
+}
+.quality .img{
+    position: absolute;
+    border-radius: 10px;
+    top: -80px;
+    right: 60px;
+
+}
+.quality .img img{
+    border-radius: 10px;
+    width: 400px;
+}
+.headquarters{
+    margin-top: 80px;
+    padding: 30px 50px;
+}
+.headquarters .title{
+    font-family: "Fraunces", serif;
+    color: #4e4d4d;
+    margin-bottom: 70px;
+
+}
+.headquarters .regions {
+    display: flex;
+    gap: 2%;
+
+}
+.headquarters .regions .region{
+    width: 30%;
+    
+}
+.headquarters .regions .region i{
+    font-size: 50px;
+    color: #1b7644;
+    margin-bottom: 35px;
+}
+.headquarters .regions .region h2{
+    font-family: "Fraunces", serif;
+    font-weight: 900;
+    margin-bottom: 15px;
+    color: #233e2f;
+}
+.headquarters .regions .region p{
+    line-height: 1.8;
+    color: #4e4d4d;
+}
+footer{
+    margin-top: 150px;
+    display: flex;
+    background-color: #2c2f36;
+    padding: 18px 38px;
+    justify-content: space-between;
+}
+.logo2{
+    display: flex;
+    align-items: center;
+    color: #f4f4f4;
+    gap: 7px;
+    font-family: "Fraunces", serif;
+}
+
+.menus2 ul li {
+    display: inline-block;
+    margin: 8px 6px;
+}
+.menus2 ul li a{
+    text-decoration: none;
+    color: #737373;
+    text-transform: uppercase;
+    font-size: 13px;
+}
+.media{
+    margin-left: 17%;
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    align-items: center;
+}
+.media i{
+    font-size: 25px;
+    color: #378f85;
+}
+
+.white-space{
+    height: 30px;
+    width: 100%;
+}
+
